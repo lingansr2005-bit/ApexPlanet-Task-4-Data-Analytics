@@ -1,0 +1,14 @@
+EXECUTIVE SALES SUMMARY
+=======================
+Total Revenue: 139,399,439.65
+Total Transactions: 1000
+Average Transaction Value: 139,399.44
+Best Performing Category: Electronics
+Highest Revenue City: Patna
+
+BUSINESS RECOMMENDATIONS
+------------------------
+Focus on high-performing product categories.
+Improve marketing in low-performing locations.
+Develop customer retention strategies.
+Monitor revenue and sales performance regularly.
